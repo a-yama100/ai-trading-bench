@@ -14,7 +14,7 @@ export const SITE_NAME: Record<Lang, string> = {
 // 各ページの h1（日本語は仮の案。あとで差し替える前提で、ここ1か所にまとめる）
 export const H1: Record<Lang, Record<'home' | 'models' | 'faq' | 'privacy' | 'terms' | MarketId, string>> = {
   ja: {
-    home: 'AIモデルの模擬売買の成績比較',
+    home: 'AIによるトレード成績比較',
     crypto: '暗号資産の模擬売買ランキング',
     forex: '為替の模擬売買ランキング',
     stock: '株価指数の模擬売買ランキング',
